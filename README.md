@@ -14,6 +14,7 @@ repositories:
 |----------|--------|-----------------------|
 | `com.k2fsa.sherpa.onnx:sherpa-onnx:2.0.1` (aar) | [k2-fsa/sherpa-onnx v2.0.1 release](https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.1), asset `sherpa-onnx-2.0.1.aar`, unmodified | `a8d09d1d32f3eb8520482c6d3d43fae674681c5b050385967c70a3c2c9bf0ee7` |
 | `com.example.mypaiab.models:silero-vad:1` (aar) | packaged here: the unmodified `silero_vad.onnx` from the [sherpa-onnx `asr-models` release](https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models) as `assets/silero_vad.onnx` | aar `97693b32bbbc3a8367b7431569c775ef130fd4862a57d543777f2c6138a753cb`, model inside `9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6` |
+| `com.github.csukuangfj:piper-phonemize:1.6.1` (aar) | [csukuangfj/piper-phonemize v1.6.1 release](https://github.com/csukuangfj/piper-phonemize/releases/tag/v1.6.1), asset `piper-phonemize-1.6.1.aar`, unmodified. Phonemizes text for Piper voices, which sherpa-onnx 2.x no longer does itself ([k2-fsa/sherpa-onnx#4055](https://github.com/k2-fsa/sherpa-onnx/pull/4055)); bundles `assets/espeak-ng-data/` | `e8cf1b31c85a199f3258144bc5c4c23b1ce942c3e5ed7fea7dd0d4227980e285` |
 
 The upstream binaries are byte-identical to the upstream release assets; compare the hash with
 the release's asset digest. Only the POM and checksum files are written here.
@@ -51,3 +52,4 @@ manifest before installing anything.
 - Whisper model weights (release assets): MIT License (OpenAI)
 - Piper voice `pl_PL-zenski_wg_glos` (release assets): MIT License, per its model card
 - eSpeak NG data (`espeak-ng-data.zip`, release asset): GPL-3.0-or-later, downloaded as data, not linked
+- piper-phonemize (with espeak-ng inside its native library): GNU GPL v3, see [`LICENSE-piper-phonemize`](LICENSE-piper-phonemize)
