@@ -31,6 +31,7 @@ Files too big for a Maven artifact live as release assets, pinned by tag:
 | Tag | Contents |
 |-----|----------|
 | [`models-whisper-turbo-v1`](https://github.com/msgeorgem/vb-maven/releases/tag/models-whisper-turbo-v1) | Whisper large-v3-turbo int8 (encoder, decoder, tokens), byte-identical to [csukuangfj/sherpa-onnx-whisper-turbo](https://huggingface.co/csukuangfj/sherpa-onnx-whisper-turbo) at commit `2ca6ff69fc878651b770880507669577ac41c2ff`. Per-file SHA-256 in the release notes |
+| [`models-piper-pl-zenski-v1`](https://github.com/msgeorgem/vb-maven/releases/tag/models-piper-pl-zenski-v1) | Piper Polish voice `pl_PL-zenski_wg_glos` (medium) for sherpa-onnx TTS: `pl_PL-zenski_wg_glos-medium.onnx` and `tokens.txt` byte-identical to [csukuangfj/vits-piper-pl_PL-zenski_wg_glos-medium](https://huggingface.co/csukuangfj/vits-piper-pl_PL-zenski_wg_glos-medium) at commit `492efa18a880c84e26d4e10d3c1e2a5a7522c27b`; `espeak-ng-data.zip` byte-identical to the [sherpa-onnx `tts-models` release](https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models) asset. SHA-256: onnx `0c02d4fba740dd4a80f05ea0a60ab7b76189c3a56b9cbe0f0c5adcdec797cc51`, tokens `ef3a7e4a8d1af0c9d4dc45aaae1a6242ebe24a7ed6f3d025a49eb29682784c6d`, zip `bc4525eafe31b4e3f5e43aea495f3169e97dd2544f1bbfe95514ce8a61baee39` |
 
 The app downloads these on first launch and verifies every file against the SHA-256 in its own
 manifest before installing anything.
@@ -48,3 +49,5 @@ manifest before installing anything.
 - The AAR bundles ONNX Runtime (`libonnxruntime.so`): MIT License, see [`LICENSE-onnxruntime`](LICENSE-onnxruntime)
 - Silero VAD model: MIT License, see [`LICENSE-silero-vad`](LICENSE-silero-vad)
 - Whisper model weights (release assets): MIT License (OpenAI)
+- Piper voice `pl_PL-zenski_wg_glos` (release assets): MIT License, per its model card
+- eSpeak NG data (`espeak-ng-data.zip`, release asset): GPL-3.0-or-later, downloaded as data, not linked
